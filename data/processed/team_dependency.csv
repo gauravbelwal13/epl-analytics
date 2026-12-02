@@ -1,0 +1,121 @@
+season,team,top_player,top_three_players,contributing_players,Dependency_Profile,team_key
+2020-21,Arsenal,16.483516483516482,42.857142857142854,20,Distributed Attack,Arsenal
+2020-21,Aston Villa,21.11111111111111,53.33333333333333,15,High Attacking Concentration,Aston Villa
+2020-21,Brighton & Hove Albion,17.46031746031746,49.2063492063492,17,High Attacking Concentration,Brighton
+2020-21,Burnley,28.846153846153843,53.84615384615385,15,High Attacking Concentration,Burnley
+2020-21,Chelsea,14.893617021276595,35.1063829787234,18,Distributed Attack,Chelsea
+2020-21,Crystal Palace,19.11764705882353,50.0,18,High Attacking Concentration,Crystal Palace
+2020-21,Everton,20.77922077922078,48.051948051948045,15,High Attacking Concentration,Everton
+2020-21,Fulham,18.181818181818183,47.72727272727273,15,High Attacking Concentration,Fulham
+2020-21,Leeds United,22.857142857142858,52.38095238095238,14,High Attacking Concentration,Leeds
+2020-21,Leicester City,22.018348623853214,46.78899082568808,18,High Attacking Concentration,Leicester
+2020-21,Liverpool,25.0,56.48148148148148,18,High Attacking Concentration,Liverpool
+2020-21,Manchester City,13.138686131386862,36.496350364963504,18,Distributed Attack,Man City
+2020-21,Manchester United,24.793388429752067,52.066115702479344,18,High Attacking Concentration,Man United
+2020-21,Newcastle United,24.285714285714285,45.714285714285715,19,High Attacking Concentration,Newcastle
+2020-21,Sheffield United,28.125,43.75,16,Distributed Attack,Sheffield United
+2020-21,Southampton,20.0,56.25,14,High Attacking Concentration,Southampton
+2020-21,Tottenham Hotspur,31.62393162393162,66.66666666666667,16,High Attacking Concentration,Tottenham
+2020-21,West Bromwich Albion,32.075471698113205,50.94339622641509,15,High Attacking Concentration,West Brom
+2020-21,West Ham United,14.150943396226415,38.679245283018865,19,Distributed Attack,West Ham
+2020-21,Wolverhampton Wanderers,20.0,43.63636363636363,18,Distributed Attack,Wolves
+2021-22,Arsenal,17.647058823529413,41.1764705882353,17,Distributed Attack,Arsenal
+2021-22,Aston Villa,14.130434782608695,39.130434782608695,18,Distributed Attack,Aston Villa
+2021-22,Brentford,21.518987341772153,45.56962025316456,17,Distributed Attack,Brentford
+2021-22,Brighton & Hove Albion,15.714285714285714,41.42857142857143,18,Distributed Attack,Brighton
+2021-22,Burnley,16.94915254237288,33.89830508474576,19,Distributed Attack,Burnley
+2021-22,Chelsea,16.535433070866144,36.22047244094488,20,Distributed Attack,Chelsea
+2021-22,Crystal Palace,18.51851851851852,43.20987654320987,17,Distributed Attack,Crystal Palace
+2021-22,Everton,21.12676056338028,43.66197183098591,18,Distributed Attack,Everton
+2021-22,Leeds United,20.588235294117645,45.588235294117645,17,Distributed Attack,Leeds
+2021-22,Leicester City,18.69158878504673,49.532710280373834,16,High Attacking Concentration,Leicester
+2021-22,Liverpool,21.818181818181817,44.242424242424235,22,Distributed Attack,Liverpool
+2021-22,Manchester City,14.465408805031446,35.84905660377359,18,Distributed Attack,Man City
+2021-22,Manchester United,20.588235294117645,46.07843137254902,19,High Attacking Concentration,Man United
+2021-22,Newcastle United,15.625,37.5,21,Distributed Attack,Newcastle
+2021-22,Norwich City,37.83783783783784,54.05405405405406,15,High Attacking Concentration,Norwich
+2021-22,Southampton,22.388059701492537,46.26865671641791,15,High Attacking Concentration,Southampton
+2021-22,Tottenham Hotspur,26.956521739130434,60.8695652173913,17,High Attacking Concentration,Tottenham
+2021-22,Watford,27.11864406779661,52.54237288135593,14,High Attacking Concentration,Watford
+2021-22,West Ham United,21.153846153846153,51.92307692307692,18,High Attacking Concentration,West Ham
+2021-22,Wolverhampton Wanderers,17.543859649122805,38.59649122807017,17,Distributed Attack,Wolves
+2022-23,AFC Bournemouth,21.311475409836063,49.18032786885246,16,High Attacking Concentration,Bournemouth
+2022-23,Arsenal,16.666666666666664,45.33333333333333,20,Distributed Attack,Arsenal
+2022-23,Aston Villa,24.705882352941178,54.11764705882353,15,High Attacking Concentration,Aston Villa
+2022-23,Brentford,25.53191489361702,56.382978723404264,16,High Attacking Concentration,Brentford
+2022-23,Brighton & Hove Albion,15.126050420168067,38.655462184873954,20,Distributed Attack,Brighton
+2022-23,Chelsea,14.0625,34.375,23,Distributed Attack,Chelsea
+2022-23,Crystal Palace,22.058823529411764,54.41176470588235,14,High Attacking Concentration,Crystal Palace
+2022-23,Everton,17.543859649122805,45.614035087719294,18,Distributed Attack,Everton
+2022-23,Fulham,17.24137931034483,41.37931034482759,18,Distributed Attack,Fulham
+2022-23,Leeds United,18.181818181818183,42.85714285714286,17,Distributed Attack,Leeds
+2022-23,Leicester City,21.839080459770116,50.57471264367816,19,High Attacking Concentration,Leicester
+2022-23,Liverpool,24.242424242424242,44.6969696969697,21,Distributed Attack,Liverpool
+2022-23,Manchester City,26.993865030674847,51.533742331288344,16,High Attacking Concentration,Man City
+2022-23,Manchester United,22.22222222222222,47.474747474747474,17,High Attacking Concentration,Man United
+2022-23,Newcastle United,21.100917431192663,45.87155963302752,15,High Attacking Concentration,Newcastle
+2022-23,Nottingham Forest,22.950819672131146,59.01639344262294,17,High Attacking Concentration,Nott'm Forest
+2022-23,Southampton,21.875,43.75,18,Distributed Attack,Southampton
+2022-23,Tottenham Hotspur,28.448275862068968,50.0,20,High Attacking Concentration,Tottenham
+2022-23,West Ham United,15.492957746478872,39.436619718309856,16,Distributed Attack,West Ham
+2022-23,Wolverhampton Wanderers,17.5,42.5,20,Distributed Attack,Wolves
+2023-24,AFC Bournemouth,23.91304347826087,44.565217391304344,20,Distributed Attack,Bournemouth
+2023-24,Arsenal,16.0,42.0,17,Distributed Attack,Arsenal
+2023-24,Aston Villa,25.581395348837212,51.16279069767442,19,High Attacking Concentration,Aston Villa
+2023-24,Brentford,17.20430107526882,43.01075268817205,22,Distributed Attack,Brentford
+2023-24,Brighton & Hove Albion,17.24137931034483,39.08045977011494,19,Distributed Attack,Brighton
+2023-24,Burnley,11.267605633802818,29.577464788732392,18,Distributed Attack,Burnley
+2023-24,Chelsea,25.78125,50.0,21,High Attacking Concentration,Chelsea
+2023-24,Crystal Palace,21.0,52.0,16,High Attacking Concentration,Crystal Palace
+2023-24,Everton,15.254237288135593,45.76271186440678,16,High Attacking Concentration,Everton
+2023-24,Fulham,10.526315789473683,31.578947368421048,20,Distributed Attack,Fulham
+2023-24,Liverpool,19.718309859154928,42.25352112676057,18,Distributed Attack,Liverpool
+2023-24,Luton Town,18.072289156626507,43.373493975903614,18,Distributed Attack,Luton
+2023-24,Manchester City,19.51219512195122,48.170731707317074,18,High Attacking Concentration,Man City
+2023-24,Manchester United,18.947368421052634,44.21052631578948,23,Distributed Attack,Man United
+2023-24,Newcastle United,16.666666666666664,42.7536231884058,21,Distributed Attack,Newcastle
+2023-24,Nottingham Forest,16.304347826086957,47.82608695652174,19,High Attacking Concentration,Nott'm Forest
+2023-24,Sheffield United,19.607843137254903,50.98039215686275,13,High Attacking Concentration,Sheffield United
+2023-24,Tottenham Hotspur,21.09375,44.53125,18,Distributed Attack,Tottenham
+2023-24,West Ham United,22.448979591836736,51.02040816326531,16,High Attacking Concentration,West Ham
+2023-24,Wolverhampton Wanderers,21.59090909090909,53.40909090909091,15,High Attacking Concentration,Wolves
+2024-25,AFC Bournemouth,18.181818181818183,45.45454545454545,16,Distributed Attack,Bournemouth
+2024-25,Arsenal,12.903225806451612,35.483870967741936,20,Distributed Attack,Arsenal
+2024-25,Aston Villa,25.24271844660194,52.42718446601942,17,High Attacking Concentration,Aston Villa
+2024-25,Brentford,24.770642201834864,57.79816513761469,14,High Attacking Concentration,Brentford
+2024-25,Brighton & Hove Albion,15.238095238095239,41.904761904761905,19,Distributed Attack,Brighton
+2024-25,Chelsea,21.100917431192663,47.70642201834863,19,High Attacking Concentration,Chelsea
+2024-25,Crystal Palace,18.39080459770115,52.8735632183908,17,High Attacking Concentration,Crystal Palace
+2024-25,Everton,14.925373134328357,40.298507462686565,20,Distributed Attack,Everton
+2024-25,Fulham,15.306122448979592,40.816326530612244,16,Distributed Attack,Fulham
+2024-25,Ipswich Town,22.950819672131146,39.34426229508196,20,Distributed Attack,Ipswich
+2024-25,Leicester City,22.413793103448278,43.10344827586207,16,Distributed Attack,Leicester
+2024-25,Liverpool,31.125827814569533,52.317880794701985,16,High Attacking Concentration,Liverpool
+2024-25,Manchester City,20.491803278688526,36.885245901639344,18,Distributed Attack,Man City
+2024-25,Manchester United,26.027397260273972,56.16438356164383,16,High Attacking Concentration,Man United
+2024-25,Newcastle United,25.0,53.44827586206897,16,High Attacking Concentration,Newcastle
+2024-25,Nottingham Forest,22.772277227722775,55.44554455445545,17,High Attacking Concentration,Nott'm Forest
+2024-25,Southampton,14.634146341463413,36.58536585365854,19,Distributed Attack,Southampton
+2024-25,Tottenham Hotspur,14.545454545454545,41.81818181818181,20,Distributed Attack,Tottenham
+2024-25,West Ham United,29.166666666666668,54.16666666666667,15,High Attacking Concentration,West Ham
+2024-25,Wolverhampton Wanderers,22.105263157894736,52.631578947368425,16,High Attacking Concentration,Wolves
+2025-26,AFC Bournemouth,14.130434782608695,40.21739130434783,20,Distributed Attack,Bournemouth
+2025-26,Arsenal,12.711864406779661,33.05084745762712,19,Distributed Attack,Arsenal
+2025-26,Aston Villa,20.43010752688172,47.311827956989255,19,High Attacking Concentration,Aston Villa
+2025-26,Brentford,26.744186046511626,51.16279069767442,17,High Attacking Concentration,Brentford
+2025-26,Brighton & Hove Albion,16.666666666666664,33.33333333333333,20,Distributed Attack,Brighton
+2025-26,Burnley,17.741935483870968,41.935483870967744,17,Distributed Attack,Burnley
+2025-26,Chelsea,20.833333333333336,46.875,18,High Attacking Concentration,Chelsea
+2025-26,Crystal Palace,19.047619047619047,46.031746031746025,17,High Attacking Concentration,Crystal Palace
+2025-26,Everton,15.18987341772152,39.24050632911393,16,Distributed Attack,Everton
+2025-26,Fulham,24.637681159420293,52.17391304347826,18,High Attacking Concentration,Fulham
+2025-26,Leeds United,20.833333333333336,45.833333333333336,15,High Attacking Concentration,Leeds
+2025-26,Liverpool,14.285714285714285,40.0,19,Distributed Attack,Liverpool
+2025-26,Manchester City,26.717557251908396,48.09160305343511,20,High Attacking Concentration,Man City
+2025-26,Manchester United,26.785714285714285,50.0,15,High Attacking Concentration,Man United
+2025-26,Newcastle United,16.27906976744186,38.372093023255815,19,Distributed Attack,Newcastle
+2025-26,Nottingham Forest,23.456790123456788,45.67901234567901,18,High Attacking Concentration,Nott'm Forest
+2025-26,Sunderland,17.1875,40.625,17,Distributed Attack,Sunderland
+2025-26,Tottenham Hotspur,18.072289156626507,34.93975903614458,19,Distributed Attack,Tottenham
+2025-26,West Ham United,26.666666666666668,46.66666666666667,17,High Attacking Concentration,West Ham
+2025-26,Wolverhampton Wanderers,9.090909090909092,27.272727272727273,18,Distributed Attack,Wolves

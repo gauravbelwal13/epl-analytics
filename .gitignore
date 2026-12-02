@@ -1,0 +1,24 @@
+
+# External football databases
+data/external/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Jupyter notebook temporary files
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Keep example environment configuration
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
